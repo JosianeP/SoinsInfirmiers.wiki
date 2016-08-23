@@ -1,13 +1,13 @@
 
 ## Prednisone
-### Médicaments (Rx)
--[Lien Monographie Vigilance](https://www.drugs.com/prednisone.html)
--50 mg po
--Classe : Corticostéroïdes
--VIP p.44
--Guide p. 314
--Pic action po : inconnu
--1/2 vie : plasma 3.4-3.8h et tissus 18-36h
+### Informations Médicaments (Rx)
+[Lien Monographie Vigilance](https://www.drugs.com/prednisone.html)
+50 mg po
+Classe : Corticostéroïdes
+VIP p.44
+Guide p. 314
+Pic action po : inconnu
+1/2 vie : plasma 3.4-3.8h et tissus 18-36h
 
 ### Effet(s) thérapeutiques 
 
