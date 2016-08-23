@@ -2,4 +2,4 @@
 
 # Schéma de soins
 
-# Vidéos explicatifs
+# [Vidéos explicatifs](https://github.com/JosianeP/SoinsInfirmiers/wiki/Vid%C3%A9os-explicatifs)
