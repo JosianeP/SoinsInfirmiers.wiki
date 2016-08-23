@@ -1,6 +1,8 @@
-### Médicaments (Rx)
 
-Prednisone 50 mg po
+## Prednisone
+### Médicaments (Rx)
+[Lien Monographie Vigilance](https://www.drugs.com/prednisone.html)
+50 mg po
 Classe : Corticostéroïdes
 VIP p.44
 Guide p. 314
