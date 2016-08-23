@@ -24,5 +24,3 @@
 * Interactions médicamenteuses : dim. effet warfarine (coumadin) ou l'intensifie;
 
 * Surveiller les effets secondaires suivants : hypertension, signes suppression surrénalienne et ostéoporose.
-
-## Salbutamol
