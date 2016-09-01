@@ -7,7 +7,7 @@ Le but du présent Wiki est de faciliter l'étude pour nos différents cours en 
 
 ## [Communication et relation d'aide](https://github.com/JosianeP/SoinsInfirmiers/wiki/Communication-et-relation-d'aide)
 
-## Médecine chirurgie II
+## [Médecine chirurgie II](https://github.com/JosianeP/SoinsInfirmiers/wiki/M%C3%A9decine-Chirurgie-II)
 
 ## [Psychologie](https://github.com/JosianeP/SoinsInfirmiers/wiki/Psychologie)
 
