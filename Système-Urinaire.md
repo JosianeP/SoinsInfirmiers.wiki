@@ -7,7 +7,4 @@
 ## Chemin du sang dans le rein
 
 
-Aorte -> Artères rénales -> Artérioles 
-
-
-## Chemin du filtrat dans le rein
+Aorte -> Artères rénales -> Artère afférente -> Capillaires glomérulaires -> Artère efférente -> Veine cave
