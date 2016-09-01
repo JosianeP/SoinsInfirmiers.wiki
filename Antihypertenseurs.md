@@ -1,6 +1,6 @@
 ## Hydrochlorothiazide (Hydrodiuril)
 ### Informations Médicaments (Rx)
-* [Lien Monographie Vigilance](https://www.drugs.com/prednisone.html)
+* [Lien Monographie Vigilance](https://www.drugs.com/hydrochlorothiazide.html)
 * 50 mg po
 * Classe : Antihypertenseurs et Diurétiques
 * Guide p. 436
